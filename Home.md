@@ -1,5 +1,5 @@
 # braidlab wiki
 
-[braidlab workflow](braidflow-worflow): how the repository is structured; Git usage and tips.
+[braidlab workflow](braidflow-workflow): how the repository is structured; Git usage and tips.
 
 
