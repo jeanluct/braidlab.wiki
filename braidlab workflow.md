@@ -34,7 +34,7 @@ Basically, you tag the branch and then delete it. Branches are only pointers, as
 
 ## Merge commit when pulling
 
-Sometimes it might be helpful to avoid the "merge commit" when pulling by using `git pull --rebase origin master`.
+Usually helpful to avoid the "merge commit" when pulling by using `git pull --rebase origin master`.  See also [`git up`](https://pypi.python.org/pypi/git-up/1.2.1), which does this automatically.
 
 ## Roll back a commit
 
