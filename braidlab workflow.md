@@ -28,7 +28,10 @@ git push
 git tag -a branch-<feature-branch> -m "Merge <feature-branch> into <release-branch>"
 git push --tags
 git branch -d <feature-branch>
-git push origin :<feature-branch>
+# For git >= 1.7:
+git push origin --delete <feature-branch>
+# For older git (less natural syntax):
+#git push origin :<feature-branch>
 ```
 Basically, you tag the branch and then delete it. Branches are only pointers, as are tags. The difference is that branches are also heads, and move with each commit.
 
