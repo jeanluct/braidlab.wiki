@@ -12,12 +12,18 @@ The *braidlab* repository is maintained following the [GitFlow](https://www.atla
 
 ## Creating a release
 
-* From develop, make sure `CHANGELOG` is up to date.  Update version number and release date.
-* From develop, create release branch `release-X.Y.Z-branch` when getting ready for release (feature freeze, polish):
+* From `develop`, make sure `CHANGELOG` is up to date.  Update version number and release date.
+* From `develop`, hardwire the file `doc/getrelease.tex` to contains the explicit release number `X.Y.Z` instead of the `\input` statement.  Then from the `doc` folder run
+```
+make distclean; make
+```
+* Commit only `braidlab_guide.pdf` to `develop` (do not commit `getrelease.tex` yet, since we don't want the hardwired version in the `develop` branch).
+* From develop, create release branch `release-X.Y.Z-branch`:
 ```
 git checkout -b release-X.Y.Z-branch
 ```
-* In that branch, hardwire the file `doc/getrelease.tex` to contains the explicit release number.  Also update the guide by running `make clean; make` from the `doc` folder.  Commit these changes.
+* Commit the hardwired `doc/getrelease.tex` to `release-X.Y.Z-branch`.
+* Some more polish, as needed.
 * Right before release, the commit is tagged `makedist-release-X.Y.Z`.  Then the `devel` folder is deleted and the branch is merged into `master`.  The tag is necessary to make the distribution later, since the `devel` folder contains the `makedist` script.
 * Merge the branch `release-X.Y.Z-branch` into master, then tag `master` with `release-X.Y.Z`, and delete the release branch:
 ```
