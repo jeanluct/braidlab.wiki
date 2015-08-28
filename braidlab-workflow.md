@@ -39,6 +39,12 @@ git branch -d release-X.Y.Z-branch
 git push origin --delete release-X.Y.Z-branch
 ```
 * The only time we branch off `master` is for a hotfix (small but important bug fix).  The hotfix gets its own branch and is merged back into `master` and `develop`.
+* To make a distribution binary, run from the project root
+```
+git checkout makedist-release-X.Y.Z
+./devel/makedist
+```
+This will build the project binaries and create the file `braidlab.tar.gz`.
 
 See also [this](http://nvie.com/posts/a-successful-git-branching-model/).
 
