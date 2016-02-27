@@ -25,4 +25,10 @@ Scientific Reports **5**, 18564 (2015).
 
 * J.-L. Thiffeault, [_Braids of entangled particle trajectories_](http://dx.doi.org/10.1063/1.3262494), Chaos **20**, 017516 (2010).
 
+* J.-L. Thiffeault, M. D. Finn, E. Gouillart, and T. Hall, [_Topology of chaotic mixing patterns_](http://dx.doi.org/10.1063/1.2973815), Chaos **18**, 033123 (2008).
+
+* J.-L. Thiffeault and M. D. Finn, [_Topology, braids, and mixing in fluids_](http://dx.doi.org/10.1098/rsta.2006.1899), Philosophical Transactions of the Royal Society A **364**, 3251-3266 (2006).
+
+* E. Gouillart, J.-L. Thiffeault, and M. D. Finn, [_Topological Mixing with Ghost Rods_](http://dx.doi.org/10.1103/PhysRevE.73.036311), Physical Review E **73**, 036311 (2006).
+
 * J.-L. Thiffeault, [_Measuring topological chaos_](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.94.084502), Physical Review Letters **94**, 084502 (2005).
