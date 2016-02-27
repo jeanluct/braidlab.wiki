@@ -1,11 +1,11 @@
-Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you have a relevant paper you'd like added to this list.
+_Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you have a relevant paper you'd like added to this list._
 
 ### Publications that use braidlab
 
-* N. Francois, H. Xia, H. Punzmann, B. Faber, & M. Shats, [_Braid entropy of two-dimensional turbulence_](http://www.nature.com/articles/srep18564),
+* N. Francois, H. Xia, H. Punzmann, B. Faber, and M. Shats, [_Braid entropy of two-dimensional turbulence_](http://www.nature.com/articles/srep18564),
 Scientific Reports **5**, 18564 (2015).
 
-* J.-B. Caussin & D. Bartolo, [_Braiding a flock: winding statistics of interacting flying spins_](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.114.258101), Physical Review Letters **114**, 258101 (2015).
+* J.-B. Caussin and D. Bartolo, [_Braiding a flock: winding statistics of interacting flying spins_](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.114.258101), Physical Review Letters **114**, 258101 (2015).
 
 * M. Budisic and J.-L. Thiffeault, [_Finite-time braiding exponents_](http://dx.doi.org/10.1063/1.4927438), Chaos **25**, 087407 (2015).
 
