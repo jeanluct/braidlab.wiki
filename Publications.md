@@ -5,4 +5,10 @@ Scientific Reports **5**, 18564 (2015)
 
 * J.-B. Caussin & D. Bartolo, [_Braiding a flock: winding statistics of interacting flying spins_](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.114.258101), Physical Review Letters **114**, 258101 (2015)
 
+* M. Budisic and J.-L. Thiffeault, [_Finite-time braiding exponents_](http://dx.doi.org/10.1063/1.4927438), Chaos **25**, 087407 (2015).
+
 ### Publications related to braids
+
+* M. R. Allshouse and J.-L. Thiffeault, [_Detecting coherent structures using braids_](http://www.sciencedirect.com/science/article/pii/S0167278911002752), Physica D **241**, 95–105 (2012).
+
+* J.-L. Thiffeault, [_Braids of entangled particle trajectories_](http://dx.doi.org/10.1063/1.3262494), Chaos **20**, 017516 (2010).
