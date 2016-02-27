@@ -11,6 +11,8 @@ Scientific Reports **5**, 18564 (2015).
 
 ### Publications related to braids
 
+* S. E. Tumasz and J.-L. Thiffeault, [_Topological entropy and secondary folding_](http://dx.doi.org/10.1007/s00332-012-9159-9), Journal of Nonlinear Science **23** (3), 511–524 (2013).
+
 * M. R. Allshouse and J.-L. Thiffeault, [_Detecting coherent structures using braids_](http://www.sciencedirect.com/science/article/pii/S0167278911002752), Physica D **241**, 95–105 (2012).
 
 * J. G. Puckett, F. Lechenault, K. E. Daniels, and J.-L. Thiffeault,
