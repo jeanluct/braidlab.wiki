@@ -11,6 +11,12 @@ Scientific Reports **5**, 18564 (2015).
 
 * M. R. Allshouse and J.-L. Thiffeault, [_Detecting coherent structures using braids_](http://www.sciencedirect.com/science/article/pii/S0167278911002752), Physica D **241**, 95–105 (2012).
 
+* J. G. Puckett, F. Lechenault, K. E. Daniels, and J.-L. Thiffeault,
+[_Trajectory entanglement in
+  dense granular materials_](http://dx.doi.org/10.1088/1742-5468/2012/06/P06008), Journal
+  of Statistical Mechanics:
+  Theory and Experiment **2012** (6), P06008 (2012).
+
 * J.-L. Thiffeault, [_Braids of entangled particle trajectories_](http://dx.doi.org/10.1063/1.3262494), Chaos **20**, 017516 (2010).
 
 * J.-L. Thiffeault, [_Measuring topological chaos_](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.94.084502), Physical Review Letters **94**, 084502 (2005).
