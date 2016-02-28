@@ -1,6 +1,6 @@
 _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you have a relevant paper you'd like added to this list._
 
-### Publications that use braidlab
+### publications that use braidlab
 
 * N. Francois, H. Xia, H. Punzmann, B. Faber, and M. Shats, [_Braid entropy of two-dimensional turbulence_](http://www.nature.com/articles/srep18564),
 Scientific Reports **5**, 18564 (2015).
@@ -9,7 +9,7 @@ Scientific Reports **5**, 18564 (2015).
 
 * M. Budisic and J.-L. Thiffeault, [_Finite-time braiding exponents_](http://dx.doi.org/10.1063/1.4927438), Chaos **25**, 087407 (2015).
 
-### Publications related to braids
+### publications related to braids
 
 * S. E. Tumasz and J.-L. Thiffeault, [_Topological entropy and secondary folding_](http://dx.doi.org/10.1007/s00332-012-9159-9), Journal of Nonlinear Science **23** (3), 511–524 (2013).
 
@@ -24,6 +24,8 @@ Scientific Reports **5**, 18564 (2015).
 * M. D. Finn and J.-L. Thiffeault, [_Topological optimization of rod-stirring devices_](http://dx.doi.org/10.1137/100791828), SIAM Review **53** (4), 723-743 (2011).
 
 * J.-L. Thiffeault, [_Braids of entangled particle trajectories_](http://dx.doi.org/10.1063/1.3262494), Chaos **20**, 017516 (2010).
+
+* T. Hall and S. O. Yurttas, [_On the topological entropy of families of braids_](http://www.sciencedirect.com/science/article/pii/S0166864109000054), Topology and its Applications **156** (8), 1554-1564 (2009).
 
 * J.-L. Thiffeault, M. D. Finn, E. Gouillart, and T. Hall, [_Topology of chaotic mixing patterns_](http://dx.doi.org/10.1063/1.2973815), Chaos **18**, 033123 (2008).
 
