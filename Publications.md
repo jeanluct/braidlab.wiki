@@ -25,6 +25,8 @@ Scientific Reports **5**, 18564 (2015).
 
 * J.-L. Thiffeault, [_Braids of entangled particle trajectories_](http://dx.doi.org/10.1063/1.3262494), Chaos **20**, 017516 (2010).
 
+* M. Beltran del Rio, S. Nechaev, and M. Taran, [_KPZ scaling in topological mixing_](http://arxiv.org/abs/1002.1791), arXiv:1002.1791 (2010).
+
 * T. Hall and S. O. Yurttas, [_On the topological entropy of families of braids_](http://www.sciencedirect.com/science/article/pii/S0166864109000054), Topology and its Applications **156** (8), 1554-1564 (2009).
 
 * J.-L. Thiffeault, M. D. Finn, E. Gouillart, and T. Hall, [_Topology of chaotic mixing patterns_](http://dx.doi.org/10.1063/1.2973815), Chaos **18**, 033123 (2008).
