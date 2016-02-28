@@ -9,7 +9,7 @@ Scientific Reports **5**, 18564 (2015).
 
 * M. Budisic and J.-L. Thiffeault, [_Finite-time braiding exponents_](http://dx.doi.org/10.1063/1.4927438), Chaos **25**, 087407 (2015).
 
-### publications related to braids
+### publications related to applications of braids
 
 * S. E. Tumasz and J.-L. Thiffeault, [_Topological entropy and secondary folding_](http://dx.doi.org/10.1007/s00332-012-9159-9), Journal of Nonlinear Science **23** (3), 511–524 (2013).
 
@@ -38,3 +38,5 @@ Scientific Reports **5**, 18564 (2015).
 * E. Gouillart, J.-L. Thiffeault, and M. D. Finn, [_Topological Mixing with Ghost Rods_](http://dx.doi.org/10.1103/PhysRevE.73.036311), Physical Review E **73**, 036311 (2006).
 
 * J.-L. Thiffeault, [_Measuring topological chaos_](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.94.084502), Physical Review Letters **94**, 084502 (2005).
+
+* S. K. Nechaev, [_Statistics of Knots and Entangled Random Walks_](http://www.amazon.com/Statistics-Knots-Entangled-Random-Walks/dp/9810225199/ref=sr_1_1?ie=UTF8&qid=1456675502&sr=8-1&keywords=nechaev+knots), World Scientific (1996).
