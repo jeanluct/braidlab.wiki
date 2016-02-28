@@ -21,6 +21,8 @@ Scientific Reports **5**, 18564 (2015).
   of Statistical Mechanics:
   Theory and Experiment **2012** (6), P06008 (2012).
 
+* S. E. Tumasz, [_Topological stirring_](http://gradworks.umi.com/35/46/3546864.html), PhD Thesis, University of Wisconsin -- Madison (2012).
+
 * M. D. Finn and J.-L. Thiffeault, [_Topological optimization of rod-stirring devices_](http://dx.doi.org/10.1137/100791828), SIAM Review **53** (4), 723-743 (2011).
 
 * J.-L. Thiffeault, [_Braids of entangled particle trajectories_](http://dx.doi.org/10.1063/1.3262494), Chaos **20**, 017516 (2010).
