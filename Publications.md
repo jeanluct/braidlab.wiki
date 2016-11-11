@@ -2,7 +2,9 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
-* C. I. Mavrogiannisyand R. A. Knepper, [_Decentralized multi-agent navigation planning with braids_](https://www.researchgate.net/publication/309482970_Decentralized_Multi-Agent_Navigation_Planning_with_Braids), 12th International Workshop on the Algorithmic Foundations of Robotics (2016).
+* C. I. Mavrogiannisy and R. A. Knepper, [_Decentralized multi-agent navigation planning with braids_](https://www.researchgate.net/publication/309482970_Decentralized_Multi-Agent_Navigation_Planning_with_Braids), 12th International Workshop on the Algorithmic Foundations of Robotics, San Francisco (2016).
+
+* S. G. Llewellyn Smith and C. K. Taylor, [_Interacting SQG vortices and passive scalar transport_](https://joss.ucar.edu/sites/default/files/meetings/2016/issf/papers/llewellynsmith-stefan-article.pdf), 8th International Symposium on Stratified Flows, San Diego (2016).
 
 * N. Francois, H. Xia, H. Punzmann, B. Faber, and M. Shats, [_Braid entropy of two-dimensional turbulence_](http://www.nature.com/articles/srep18564),
 Scientific Reports **5**, 18564 (2015).
