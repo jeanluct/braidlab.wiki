@@ -4,7 +4,7 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 * C. I. Mavrogiannisy and R. A. Knepper, [_Decentralized multi-agent navigation planning with braids_](https://www.researchgate.net/publication/309482970_Decentralized_Multi-Agent_Navigation_Planning_with_Braids), 12th International Workshop on the Algorithmic Foundations of Robotics, San Francisco (2016).
 
-* C. K. Taylor and S. G. Llewellyn Smith, [_ Dynamics and transport properties of three surface quasigeostrophic point vortices_] (http://dx.doi.org/10.1063/1.4967806), Chaos **26**, 113117 (2016). 
+* C. K. Taylor and S. G. Llewellyn Smith, [_Dynamics and transport properties of three surface quasigeostrophic point vortices_] (http://dx.doi.org/10.1063/1.4967806), Chaos **26**, 113117 (2016). 
 
 * S. G. Llewellyn Smith and C. K. Taylor, [_Interacting SQG vortices and passive scalar transport_](https://joss.ucar.edu/sites/default/files/meetings/2016/issf/papers/llewellynsmith-stefan-article.pdf), 8th International Symposium on Stratified Flows, San Diego (2016).
 
