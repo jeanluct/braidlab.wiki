@@ -24,7 +24,7 @@ git checkout -b release-X.Y.Z-branch
 ```
 * Commit the hardwired `doc/getrelease.tex` to `release-X.Y.Z-branch`.
 * Some more polish, as needed.  (For instance, remove the "unreleased" section of change log.)
-* Right before release, the commit is tagged `makedist-release-X.Y.Z`.  Then the `devel` folder is deleted and the branch is merged into `master`.  The tag is necessary to make the distribution later, since the `devel` folder contains the `makedist` script.
+* Right before release, the commit is tagged `makedist-release-X.Y.Z`.  Then the `devel` folder is deleted in preparation for merging into `master`.  The tag is necessary to make the distribution later, since the `devel` folder contains the `makedist` script.
 * Merge the branch `release-X.Y.Z-branch` into master, then tag `master` with `release-X.Y.Z`, and delete the release branch:
 ```
 git checkout release-X.Y.Z-branch
