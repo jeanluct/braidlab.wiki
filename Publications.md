@@ -17,6 +17,8 @@ Scientific Reports **5**, 18564 (2015).
 
 ### publications related to applications of braids
 
+* M. Akpulat and M. Ekinci, [_Observing the entropy of crowd movements_](https://doi.org/10.1109/SIU.2017.7960575), 25th Signal Processing and Communications Applications Conference (SIU), Antalya, Turkey, (2017).
+
 * S. E. Tumasz and J.-L. Thiffeault, [_Topological entropy and secondary folding_](http://dx.doi.org/10.1007/s00332-012-9159-9), Journal of Nonlinear Science **23** (3), 511–524 (2013).
 
 * M. R. Allshouse and J.-L. Thiffeault, [_Detecting coherent structures using braids_](http://www.sciencedirect.com/science/article/pii/S0167278911002752), Physica D **241**, 95–105 (2012).
