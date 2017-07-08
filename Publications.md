@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* M. Akpulat and M. Ekinci, [_Observing the entropy of crowd movements_](https://doi.org/10.1109/SIU.2017.7960575), 25th Signal Processing and Communications Applications Conference (SIU), Antalya, Turkey, (2017).
+
 * C. I. Mavrogiannisy and R. A. Knepper, [_Decentralized multi-agent navigation planning with braids_](https://www.researchgate.net/publication/309482970_Decentralized_Multi-Agent_Navigation_Planning_with_Braids), 12th International Workshop on the Algorithmic Foundations of Robotics, San Francisco (2016).
 
 * C. K. Taylor and S. G. Llewellyn Smith, [_Dynamics and transport properties of three surface quasigeostrophic point vortices_](http://dx.doi.org/10.1063/1.4967806), Chaos **26**, 113117 (2016). 
@@ -16,8 +18,6 @@ Scientific Reports **5**, 18564 (2015).
 * M. Budisic and J.-L. Thiffeault, [_Finite-time braiding exponents_](http://dx.doi.org/10.1063/1.4927438), Chaos **25**, 087407 (2015).
 
 ### publications related to applications of braids
-
-* M. Akpulat and M. Ekinci, [_Observing the entropy of crowd movements_](https://doi.org/10.1109/SIU.2017.7960575), 25th Signal Processing and Communications Applications Conference (SIU), Antalya, Turkey, (2017).
 
 * S. E. Tumasz and J.-L. Thiffeault, [_Topological entropy and secondary folding_](http://dx.doi.org/10.1007/s00332-012-9159-9), Journal of Nonlinear Science **23** (3), 511–524 (2013).
 
