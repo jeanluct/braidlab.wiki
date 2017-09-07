@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+*  S. Candelaresi, D. I. Pontin, and G. Hornig, [_Quantifying the tangling of trajectories using the topological entropy_](http://dx.doi.org/10.1063/1.5000812), Chaos **27**, 093102 (2017). 
+
 * M. Akpulat and M. Ekinci, [_Observing the entropy of crowd movements_](https://doi.org/10.1109/SIU.2017.7960575), 25th Signal Processing and Communications Applications Conference (SIU), Antalya, Turkey, (2017).
 
 * C. I. Mavrogiannisy and R. A. Knepper, [_Decentralized multi-agent navigation planning with braids_](https://www.researchgate.net/publication/309482970_Decentralized_Multi-Agent_Navigation_Planning_with_Braids), 12th International Workshop on the Algorithmic Foundations of Robotics, San Francisco (2016).
