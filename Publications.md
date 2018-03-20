@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* J.-L. Thiffeault, [_The mathematics of taffy pullers_](http://dx.doi.org/10.1007%2Fs00283-018-9788-4), Mathematical Intelligencer **40** (1), 26-35 (2018).
+
 * C. I. Mavrogiannis, W. B. Thomason, and R. A. Knepper, [_Social momentum: A framework for legible navigation in dynamic multi-agent environments_](https://www.researchgate.net/publication/322293634_Social_Momentum_A_Framework_for_Legible_Navigation_in_Dynamic_Multi-Agent_Environments), IEEE/ACM International Conference on Human-Robot Interaction (HRI '18), Chicago IL (2018).
 
 * S. Candelaresi, D. I. Pontin, and G. Hornig, [_Quantifying the tangling of trajectories using the topological entropy_](http://dx.doi.org/10.1063/1.5000812), Chaos **27**, 093102 (2017). 
