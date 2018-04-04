@@ -12,7 +12,7 @@ The *braidlab* repository is maintained following the [GitFlow](https://www.atla
 
 ## Creating a release
 
-* From `develop`, make sure `CHANGELOG.md` is up to date.  Update version number and release date.  Also update the links at the bottom giving differences between versions.
+* From `develop`, make sure `CHANGELOG.md` is up to date.  Update version number and release date.  (Leave unreleased section; it will be removed in the master branch.)  Also update the links at the bottom giving differences between versions.  Commit those changes.
 * From `develop`, hardwire the file `doc/getrelease.tex` to contains the explicit release number `X.Y.Z` instead of the `\input` statement.  Then from the `doc` folder run
 ```
 make distclean; make
