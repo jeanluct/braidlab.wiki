@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* C. I. Mavrogiannis and R. A. Knepper, [_Multi-agent path topology in support of socially competent navigation planning_](https://www.researchgate.net/publication/325553626_Multi-Agent_Path_Topology_in_Support_of_Socially_Competent_Navigation_Planning), The International Journal of Robotics Research, in press (2018).
+
 * J.-L. Thiffeault, [_The mathematics of taffy pullers_](http://dx.doi.org/10.1007%2Fs00283-018-9788-4), Mathematical Intelligencer **40** (1), 26-35 (2018).
 
 * C. I. Mavrogiannis, W. B. Thomason, and R. A. Knepper, [_Social momentum: A framework for legible navigation in dynamic multi-agent environments_](https://www.researchgate.net/publication/322293634_Social_Momentum_A_Framework_for_Legible_Navigation_in_Dynamic_Multi-Agent_Environments), IEEE/ACM International Conference on Human-Robot Interaction (HRI '18), Chicago IL (2018).
