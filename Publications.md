@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* C. I. Mavrogiannis, [_Motion Planning for Socially Competent Robot Navigation_](https://search.proquest.com/docview/2241697092), PhD Thesis (2019).
+
 * M. Akpulat and M. Ekinci, [_Determining complexity within the crowd
 movements_](https://doi.org/10.1109/SIU.2018.8404822), 26th Signal Processing and Communications Applications Conference (SIU), Izmir, Turkey (2018).
 
