@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* M. Yeung, D. Cohen-Steiner, and M. Desbrun, [_Material coherence from trajectories via Burau eigenanalysis of braids_](http://www.geometry.caltech.edu/pubs/YCSD19.pdf), preprint (2019).
+
 * M. Akpulat and M. Ekinci, [_Detecting interaction/complexity within crowd movements using braid entropy_](https://doi.org/10.1631/FITEE.1800313), Frontiers of Information Technology & Electronic Engineering, **20** (6), 849-861 (2019).
 
 * C. I. Mavrogiannis, [_Motion Planning for Socially Competent Robot Navigation_](https://search.proquest.com/docview/2241697092), PhD Thesis (2019).
