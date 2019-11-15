@@ -10,6 +10,15 @@ The *braidlab* repository is maintained following the [GitFlow](https://www.atla
 * New features get [merged](#merging-a-feature-branch)
  into `develop` when ready.  Use `git merge --no-ff` to force a commit message.
 
+## Before creating a release
+
+* Any final issues that should be resolved?  Close resolved issues, move other issues to a different milestone.
+* Should the copyright year or email addresses in `COPYING` be updated?  Use `devel/insertboiler` script.
+* Any links to update in `README.md`?  Any years?  Any new contributors to thank?
+* Should the instructions in the guide be updated?  Inspect examples in guide to make sure the output hasn't changed.
+* Should any code in `extern` be updated?
+* Run the testsuite, with and without the `'nomex'` option.
+
 ## Creating a release
 
 * From `develop`, make sure `CHANGELOG.md` is up to date.  Update version number and release date.  (Leave unreleased section; it will be removed in the master branch.)  Also update the links at the bottom giving differences between versions.  Commit those changes.
@@ -23,7 +32,8 @@ make distclean; make
 git checkout -b release-X.Y.Z-branch
 ```
 * Commit the hardwired `doc/getrelease.tex` to `release-X.Y.Z-branch`.
-* Some more polish, as needed.  (For instance, remove the "unreleased" section of change log.)
+* Remove the `[Unreleased]` section of `CHANGELOG.md`.
+* Some more polish, as needed.
 * Right before release, the commit is tagged `makedist-release-X.Y.Z`.  Then the `devel` folder is deleted in preparation for merging into `master`.  The tag is necessary to make the distribution later, since the `devel` folder contains the `makedist` script.
 * Merge the branch `release-X.Y.Z-branch` into master, then tag `master` with `release-X.Y.Z`, and delete the release branch:
 ```
