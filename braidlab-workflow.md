@@ -13,6 +13,7 @@ The *braidlab* repository is maintained following the [GitFlow](https://www.atla
 ## Before creating a release
 
 * Any final issues that should be resolved?  Close resolved issues, move other issues to a different milestone.
+* Is `CHANGELOG.md` up to date?  Review commit log.
 * Should the copyright year or email addresses in `COPYING` be updated?  Use `devel/insertboiler` script.
 * Any links to update in `README.md`?  Any years?  Any new contributors to thank?
 * Should the instructions in the guide be updated?  Inspect examples in guide to make sure the output hasn't changed.
@@ -21,7 +22,9 @@ The *braidlab* repository is maintained following the [GitFlow](https://www.atla
 
 ## Creating a release
 
-* From `develop`, make sure `CHANGELOG.md` is up to date.  Update version number and release date.  (Leave unreleased section; it will be removed in the master branch.)  Also update the links at the bottom giving differences between versions.  Commit those changes.
+* From `develop`, make sure `CHANGELOG.md` is up to date.  Update version number and release date.  (Leave unreleased section; it will be removed in the master branch.)
+* Also update the links in `CHANGELOG.md` at the bottom giving differences between versions.
+* Commit those changes to `CHANGELOG.md`.
 * From `develop`, hardwire the file `doc/getrelease.tex` to contains the explicit release number `X.Y.Z` instead of the `\input` statement.  Then from the `doc` folder run
 ```
 make distclean; make
