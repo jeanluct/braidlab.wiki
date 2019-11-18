@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* M. Filippi, M. Budišić, M. R. Allshouse, S. Atis, J.-L. Thiffeault, and T. Peacock, [_Using braids to quantify interface growth and coherence in a rotor-oscillator flow_](https://arxiv.org/abs/1910.12779), preprint (2019).
+
 * M. Yeung, D. Cohen-Steiner, and M. Desbrun, [_Material coherence from trajectories via Burau eigenanalysis of braids_](http://www.geometry.caltech.edu/pubs/YCSD19.pdf), preprint (2019).
 
 * M. Akpulat and M. Ekinci, [_Detecting interaction/complexity within crowd movements using braid entropy_](https://doi.org/10.1631/FITEE.1800313), Frontiers of Information Technology & Electronic Engineering, **20** (6), 849-861 (2019).
@@ -32,7 +34,7 @@ Scientific Reports **5**, 18564 (2015).
 
 * J.-B. Caussin and D. Bartolo, [_Braiding a flock: winding statistics of interacting flying spins_](http://journals.aps.org/prl/abstract/10.1103/PhysRevLett.114.258101), Physical Review Letters **114**, 258101 (2015).
 
-* M. Budisic and J.-L. Thiffeault, [_Finite-time braiding exponents_](http://dx.doi.org/10.1063/1.4927438), Chaos **25**, 087407 (2015).
+* M. Budišić and J.-L. Thiffeault, [_Finite-time braiding exponents_](http://dx.doi.org/10.1063/1.4927438), Chaos **25**, 087407 (2015).
 
 ### publications related to applications of braids
 
