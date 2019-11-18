@@ -6,9 +6,11 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 * M. Yeung, D. Cohen-Steiner, and M. Desbrun, [_Material coherence from trajectories via Burau eigenanalysis of braids_](http://www.geometry.caltech.edu/pubs/YCSD19.pdf), preprint (2019).
 
+* J. C. Lynch, [_pseudo-Anosov homeomorphisms with large topological entropy_](https://www.dropbox.com/s/cqrtn5f7lnxfyzh/Lynch_thesis.pdf?dl=0), PhD Thesis, University of Wisconsin &ndash; Madison (2019).
+
 * M. Akpulat and M. Ekinci, [_Detecting interaction/complexity within crowd movements using braid entropy_](https://doi.org/10.1631/FITEE.1800313), Frontiers of Information Technology & Electronic Engineering, **20** (6), 849-861 (2019).
 
-* C. I. Mavrogiannis, [_Motion Planning for Socially Competent Robot Navigation_](https://search.proquest.com/docview/2241697092), PhD Thesis (2019).
+* C. I. Mavrogiannis, [_Motion Planning for Socially Competent Robot Navigation_](https://search.proquest.com/docview/2241697092), PhD Thesis, Cornell University (2019).
 
 * M. Akpulat and M. Ekinci, [_Determining complexity within the crowd
 movements_](https://doi.org/10.1109/SIU.2018.8404822), 26th Signal Processing and Communications Applications Conference (SIU), Izmir, Turkey (2018).
