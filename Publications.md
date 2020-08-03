@@ -2,6 +2,9 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* C. I. Mavrogiannis, J. A. DeCastro, and R. A. Knepper, [_Implicit Multi-Agent Coordination at Unsignalized
+Intersections via Topological Inference_](https://arxiv.org/pdf/2004.05205.pdf), preprint (2020).
+
 * M. Filippi, M. Budišić, M. R. Allshouse, S. Atis, J.-L. Thiffeault, and T. Peacock, [_Using braids to quantify interface growth and coherence in a rotor-oscillator flow_](https://arxiv.org/abs/1910.12779), preprint (2019).
 
 * M. Yeung, D. Cohen-Steiner, and M. Desbrun, [_Material coherence from trajectories via Burau eigenanalysis of braids_](http://www.geometry.caltech.edu/pubs/YCSD19.pdf), preprint (2019).
