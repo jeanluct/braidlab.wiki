@@ -22,9 +22,9 @@ The *braidlab* repository is maintained following the [GitFlow](https://www.atla
 
 ## Creating a release
 
-* From `develop`, make sure `CHANGELOG.md` is up to date.  Update version number and release date.  (Leave unreleased section; it will be removed in the master branch.)
+* From the `develop` branch, make sure `CHANGELOG.md` is up to date.  Update version number and release date.  (Leave unreleased section; it will be removed in the master branch.)
 * Also update the links in `CHANGELOG.md` at the bottom giving differences between versions.
-* Commit those changes to `CHANGELOG.md`.
+* Commit those changes to `CHANGELOG.md` in `develop`.
 * From `develop`, hardwire the file `doc/getrelease.tex` to contains the explicit release number `X.Y.Z` instead of the `\input` statement.  Then from the `doc` folder run
 ```
 make distclean; make
@@ -35,29 +35,37 @@ make distclean; make
 git checkout -b release-X.Y.Z-branch
 ```
 * Commit the hardwired `doc/getrelease.tex` to `release-X.Y.Z-branch`.
-* Remove the `[Unreleased]` section of `CHANGELOG.md`.
+* Remove the `[Unreleased]` section of `CHANGELOG.md`, commit to `release-X.Y.Z-branch`.
 * Some more polish, as needed.
-* Right before release, the commit is tagged `makedist-release-X.Y.Z`.  Then the `devel` folder is deleted in preparation for merging into `master`.  The tag is necessary to make the distribution later, since the `devel` folder contains the `makedist` script.
-* Merge the branch `release-X.Y.Z-branch` into master, then tag `master` with `release-X.Y.Z`, and delete the release branch:
+* Right before release, tag the last changeset with `makedist-release-X.Y.Z`:
+```
+git tag makedist-release-X.Y.Z
+```
+Then delete the `devel` folder in the branch `release-X.Y.Z-branch` in preparation for merging into `master`.  The tag is necessary to make the distribution later, since the `devel` folder contains the `makedist` script.
+* Following these instructions, merge the branch `release-X.Y.Z-branch` into `master`, then tag `master` with `release-X.Y.Z`, and delete the release branch:
 ```
 git checkout release-X.Y.Z-branch
 git pull
 git checkout master
 git pull
 git merge --no-ff release-X.Y.Z-branch  # might get merge conflict with doc/getrelease.tex
+```
+Resolve the merge conflicts (remember to delete all the `=====` -- it's easy to forget).  To continue:
+```
 git push
 git tag -a release-X.Y.Z -m "Merge release-X.Y.Z-branch into master"
 git push --tags
-git branch -d release-X.Y.Z-branch
+git branch -d release-X.Y.Z-branch             # we no longer need the release branch
 git push origin --delete release-X.Y.Z-branch  # may not be necessary
 ```
+The net result is that we have two tags: `release-X.Y.Z`, which is the actual release, and `makedist-release-X.Y.Z`, which is the same release but with the `devel` folder included.  The latter is used to make a zip/tarball of the release as described below.
 * The only time we branch off `master` is for a hotfix (small but important bug fix).  The hotfix gets its own branch and is merged back into `master` and `develop`.
 * To make a distribution binary, run from the project root
 ```
 git checkout makedist-release-X.Y.Z
 ./devel/makedist
 ```
-This will build the project binaries and create the file `braidlab.tar.gz`.
+This will build the project binaries and create the file `braidlab.tar.gz` and `braidlab.zip`.
 
 See also [this](http://nvie.com/posts/a-successful-git-branching-model/).
 
