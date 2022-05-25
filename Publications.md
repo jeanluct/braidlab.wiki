@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* G. Di Labbio, J.-L. Thiffeault, and L. Kadem, [_Braids in the heart: global measures of mixing for cardiovascular flows_](https://doi.org/10.1017/flo.2022.6), Flow **2**, E12 (2022).
+
 * C. I. Mavrogiannis, J. A. DeCastro, and S. S. Srinivasa, [_Analyzing Multiagent Interactions in Traffic Scenes via Topological Braids_](https://arxiv.org/abs/2109.07060), preprint (2021).
 
 * C. I. Mavrogiannis, J. A. DeCastro, and R. A. Knepper, [_Implicit Multi-Agent Coordination at Unsignalized
