@@ -3,7 +3,7 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 ### publications that use braidlab
 
 * C. I. Mavrogiannis, J. A. DeCastro, and S. S. Srinivasa, [_Implicit Multiagent Coordination at Uncontrolled
-Intersections via Topological Braids_](https://chrismavrogiannis.com/docs/papers/conferences/mavrogiannisEtal_WAFR2022.pdf), preprint (2022).
+Intersections via Topological Braids_](https://doi.org/10.1007/978-3-031-21090-7_22), in S. M. LaValle et al. (Eds.): WAFR 2022, SPAR 25, pp. 368&ndash;384 (2023).
 
 * G. Di Labbio, J.-L. Thiffeault, and L. Kadem, [_Braids in the heart: global measures of mixing for cardiovascular flows_](https://doi.org/10.1017/flo.2022.6), Flow **2**, E12 (2022).
 
