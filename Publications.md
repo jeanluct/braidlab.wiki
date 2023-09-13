@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* C. I. Mavrogiannis, J. A. DeCastro, and S. S. Srinivasa, [_Abstracting road traffic via topological braids: Applications to traffic flow analysis and distributed control_](https://doi.org/10.1177/02783649231188740), The International Journal of Robotics Research. 0(0) (2023).
+
 * C. I. Mavrogiannis, J. A. DeCastro, and S. S. Srinivasa, [_Implicit Multiagent Coordination at Uncontrolled
 Intersections via Topological Braids_](https://doi.org/10.1007/978-3-031-21090-7_22), in S. M. LaValle et al. (Eds.): WAFR 2022, SPAR 25, pp. 368&ndash;384 (2023).
 
