@@ -2,6 +2,8 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 ### publications that use braidlab
 
+* Y. Wang and J. Berx, [_Braided mixing in confined chiral active matter_](https://arxiv.org/abs/2505.01847), preprint (2025).
+
 * M. Akpulat and M. Ekinci, [_Anomaly detection in crowd scenes via cross trajectories_](https://doi.org/10.1007/s10489-025-06338-z), Applied Intelligence, **55**, 525 (2025).
 
 * C. I. Mavrogiannis, J. A. DeCastro, and S. S. Srinivasa, [_Abstracting road traffic via topological braids: Applications to traffic flow analysis and distributed control_](https://doi.org/10.1177/02783649231188740), The International Journal of Robotics Research. 0(0) (2023).
