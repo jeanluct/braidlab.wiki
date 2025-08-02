@@ -19,6 +19,7 @@ The *braidlab* repository is maintained following the [GitFlow](https://www.atla
 * Should the instructions in the guide be updated?  Inspect examples in guide to make sure the output hasn't changed.
 * Should any code in `extern` be updated?
 * Run the testsuite, with and without the `'nomex'` option.
+* Has the `develop` branch been pushed to GitHub?
 
 ## Creating a release
 
