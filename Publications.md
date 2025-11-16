@@ -8,7 +8,7 @@ _Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you
 
 * M. Akpulat and M. Ekinci, [_Anomaly detection in crowd scenes via cross trajectories_](https://doi.org/10.1007/s10489-025-06338-z), Applied Intelligence, **55**, 525 (2025).
 
-* C. I. Mavrogiannis, J. A. DeCastro, and S. S. Srinivasa, [_Abstracting road traffic via topological braids: Applications to traffic flow analysis and distributed control_](https://doi.org/10.1177/02783649231188740), The International Journal of Robotics Research. 0(0) (2023).
+* C. I. Mavrogiannis, J. A. DeCastro, and S. S. Srinivasa, [_Abstracting road traffic via topological braids: Applications to traffic flow analysis and distributed control_](https://doi.org/10.1177/02783649231188740), The International Journal of Robotics Research. 43(9) (2023).
 
 * J.-L. Thiffeault, [_Braids and Dynamics_](https://link.springer.com/book/10.1007/978-3-031-04790-9), Springer (2022).
 
