@@ -1,4 +1,4 @@
-_Please contact [Jean-Luc Thiffeault](http://www.math.wisc.edu/~jeanluc/) if you have a relevant paper you'd like added to this list._
+_Please contact [Jean-Luc Thiffeault](https://people.math.wisc.edu/~thiffeault/) if you have a relevant paper you'd like added to this list._
 
 ### publications that use braidlab
 
