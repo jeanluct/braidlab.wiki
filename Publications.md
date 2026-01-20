@@ -2,9 +2,9 @@ _Please contact [Jean-Luc Thiffeault](https://people.math.wisc.edu/~thiffeault/)
 
 ### publications that use braidlab
 
-* M. Allen-Williams, [_Dancing braids_](https://mair.allen-williams.com/notes/braids/SpringProgressReport.pdf), unpublished note (2025).  Annular braids as a model of Scottish country dancing.
+* Y. Wang and J. Berx, [_Braided mixing in confined chiral active matter_](https://pubs-rsc-org.ezproxy.library.wisc.edu/en/content/articlelanding/2025/sm/d5sm00484e), Soft Matter, **21**, 6697 (2025).
 
-* Y. Wang and J. Berx, [_Braided mixing in confined chiral active matter_](https://arxiv.org/abs/2505.01847), preprint (2025).
+* M. Allen-Williams, [_Dancing braids_](https://mair.allen-williams.com/notes/braids/SpringProgressReport.pdf), unpublished note (2025).  Annular braids as a model of Scottish country dancing.
 
 * M. Akpulat and M. Ekinci, [_Anomaly detection in crowd scenes via cross trajectories_](https://doi.org/10.1007/s10489-025-06338-z), Applied Intelligence, **55**, 525 (2025).
 
