@@ -96,7 +96,7 @@ test_braidlab('NoMEX')
    Typical commit command:
 
    ```bash
-   git add CHANGELOG.md doc/getrelease.tex doc/braidlab_guide.pdf
+   git add CHANGELOG.md doc/getrelease.tex
    git commit -m "Prepare release X.Y.Z metadata and guide"
    ```
 
@@ -145,8 +145,8 @@ test_braidlab('NoMEX')
   before committing.
 - The most common conflict files are `CHANGELOG.md` and `doc/getrelease.tex`.
 - Keep release-only edits out of `develop` unless they should persist there.
-- If `doc/getrelease.tex` and `braidlab_guide.pdf` are out of sync, rebuild
-  the guide before tagging.
+- The PDF guide is built by GitHub Actions during release packaging, so it
+  does not need to be committed to the repository for release archives.
 - If a package file is missing expected files, check the staging and
   packaging steps in the GitHub Actions job output.
 
