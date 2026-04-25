@@ -2,7 +2,9 @@
 
 This page is a practical, step-by-step maintainer guide.
 
-For full CI (Continuous Integration) details and release knobs, see:
+For full CI (Continuous Integration: automatic checks that run after you push
+code, including build and packaging jobs in GitHub Actions) details and
+release knobs, see:
 
 - `devel/ci-workflow.md`
 - `devel/release-config.md`
@@ -59,6 +61,15 @@ Use this as a pre-release reminder list:
 - Run tests with and without `'nomex'`.
 - Make sure `develop` is pushed.
 
+Typical test commands from MATLAB:
+
+```matlab
+addpath(pwd)
+cd testsuite
+test_braidlab
+test_braidlab('NoMEX')
+```
+
 ## Creating a release (step-by-step)
 
 1. On `develop`, finish release notes in `CHANGELOG.md`.
@@ -108,22 +119,36 @@ Use this as a pre-release reminder list:
    git push --tags
    ```
 
-7. CI builds package archives from the `release-*` tag.
-   Download those artifacts from GitHub Actions and attach them to the
-   GitHub Release entry.
+7. The `git push` command above starts GitHub Actions, which builds the
+   release zip/tar files for tag `release-X.Y.Z`.
+   To download package files:
+   - open `Actions` in GitHub,
+   - open `Build Braidlab Packages`,
+   - select the run started by tag `release-X.Y.Z` (not the separate run
+     started by a branch push),
+   - scroll to the **Artifacts** section and download the generated
+     `.zip`/`.tar.gz` files.
+   Attach those downloaded files to the GitHub Release page.
    (Historical note: older releases used `makedist-release-X.Y.Z` tags and
    `./devel/makedist` to build archives locally. Those extra `makedist` tags
    are no longer needed.)
+
+8. After the release is tagged, return to `develop` and check release-only
+   edits:
+   - Keep edits that should remain in day-to-day development.
+   - If `doc/getrelease.tex` was hardwired only for release prep, restore the
+     non-release form on `develop`.
 
 ## Gotchas and reminders during release
 
 - If merge conflicts appear in release files, clean all conflict markers
   before committing.
+- The most common conflict files are `CHANGELOG.md` and `doc/getrelease.tex`.
 - Keep release-only edits out of `develop` unless they should persist there.
 - If `doc/getrelease.tex` and `braidlab_guide.pdf` are out of sync, rebuild
   the guide before tagging.
-- If a CI package artifact is missing expected files, check the staging and
-  packaging steps in the workflow run logs.
+- If a package file is missing expected files, check the staging and
+  packaging steps in the GitHub Actions job output.
 
 ## Merging a feature branch
 
@@ -138,6 +163,26 @@ git merge --no-ff <feature-branch>
 git push
 git branch -d <feature-branch>
 git push origin --delete <feature-branch>
+```
+
+## Hotfix procedure
+
+For urgent fixes that must go directly into a release:
+
+```bash
+git checkout master
+git pull
+git checkout -b hotfix-<short-description>
+# make and commit the fix
+git checkout master
+git merge --no-ff hotfix-<short-description>
+git tag -a release-<next-version> -m "Hotfix release <next-version>"
+git push
+git push --tags
+git checkout develop
+git pull
+git merge --no-ff hotfix-<short-description>
+git push
 ```
 
 ## Pulling and rollback tips
