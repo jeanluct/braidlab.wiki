@@ -6,8 +6,8 @@ For full CI (Continuous Integration: automatic checks that run after you push
 code, including build and packaging jobs in GitHub Actions) details and
 release knobs, see:
 
-- `devel/ci-workflow.md`
-- `devel/release-config.md`
+- `devel/CI-WORKFLOW.md`
+- `devel/RELEASE-CONFIG.md`
 - `.github/workflows/build-braidlab-packages.yml`
 
 ## General branch structure
