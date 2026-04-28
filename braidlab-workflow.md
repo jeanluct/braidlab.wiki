@@ -75,9 +75,9 @@ test_braidlab('NoMEX')
 1. On `develop`, finish release notes in `CHANGELOG.md`.  Update version
    number and release date.  (Leave unreleased section; it will be removed in
    the master branch.)
-  * Also update the links in `CHANGELOG.md` at the bottom giving differences
-    between versions.
-  * Commit those changes to `CHANGELOG.md` in `develop`.
+   - Also update the links in `CHANGELOG.md` at the bottom giving differences
+     between versions.
+   - Commit those changes to `CHANGELOG.md` in `develop`.
 
 
 2. Hardwire the release number in `doc/getrelease.tex` (set `X.Y.Z` explicitly),
