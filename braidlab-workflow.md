@@ -96,7 +96,7 @@ test_braidlab('NoMEX')
 
    ```bash
    git add CHANGELOG.md doc/getrelease.tex
-   git commit -m "Prepare release X.Y.Z metadata and guide"
+   git commit -m "Prepare release-X.Y.Z metadata and guide"
    ```
 
 4. Remove `devel/` from the release branch before merging to `master`, and
@@ -113,6 +113,8 @@ test_braidlab('NoMEX')
    git checkout master
    git pull
    git merge --no-ff release-X.Y.Z-branch
+   # resolve merge conflicts in CHANGELOG.md and doc/getrelease.tex
+   git commit
    git tag -a release-X.Y.Z -m "Release X.Y.Z"
    git push
    git push --tags
