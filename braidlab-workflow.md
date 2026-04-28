@@ -80,23 +80,16 @@ test_braidlab('NoMEX')
    - Commit those changes to `CHANGELOG.md` in `develop`.
 
 
-2. Hardwire the release number in `doc/getrelease.tex` (set `X.Y.Z` explicitly),
-   then rebuild the guide:
-
-   ```bash
-   make -C doc distclean
-   make -C doc
-   ```
-
-3. Create a release branch from `develop`:
+2. Create a release branch from `develop`:
 
    ```bash
    git checkout -b release-X.Y.Z-branch
    ```
 
-4. Commit release-only edits on the release branch, including:
-   - hardwired `doc/getrelease.tex`,
-   - final `CHANGELOG.md` cleanup,
+3. Commit release-only edits on the release branch, including:
+   - hardwired `doc/getrelease.tex` (set `X.Y.Z` explicitly),
+   - final `CHANGELOG.md` cleanup (remove the `Unreleased` section on the
+     release branch),
    - any other release polish.
 
    Typical commit command:
@@ -106,7 +99,7 @@ test_braidlab('NoMEX')
    git commit -m "Prepare release X.Y.Z metadata and guide"
    ```
 
-5. Remove `devel/` from the release branch before merging to `master`, and
+4. Remove `devel/` from the release branch before merging to `master`, and
    commit that removal on the release branch:
 
    ```bash
@@ -114,7 +107,7 @@ test_braidlab('NoMEX')
    git commit -m "Remove devel from release branch before merge to master"
    ```
 
-6. Merge release branch into `master` and tag the release:
+5. Merge release branch into `master` and tag the release:
 
    ```bash
    git checkout master
@@ -125,7 +118,7 @@ test_braidlab('NoMEX')
    git push --tags
    ```
 
-7. The `git push` command above starts GitHub Actions, which builds the
+6. The `git push` command above starts GitHub Actions, which builds the
    release zip/tar files for tag `release-X.Y.Z`.
    To download package files:
    - open `Actions` in GitHub,
@@ -139,7 +132,7 @@ test_braidlab('NoMEX')
    `./devel/makedist` to build archives locally. Those extra `makedist` tags
    are no longer needed.)
 
-8. After the release is tagged, return to `develop` and check release-only
+7. After the release is tagged, return to `develop` and check release-only
    edits:
    - Keep edits that should remain in day-to-day development.
    - If `doc/getrelease.tex` was hardwired only for release prep, restore the
